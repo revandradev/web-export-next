@@ -37,7 +37,9 @@ const Navbar = () => {
           <div className="bg-primary p-2 rounded-lg group-hover:bg-secondary transition-colors">
             <Ship className="w-6 h-6 text-white" />
           </div>
-          <span className="text-xl font-bold tracking-tight text-primary dark:text-white">
+          <span className={`text-xl font-bold tracking-tight transition-colors ${
+            isScrolled ? "text-primary dark:text-white" : "text-white"
+          }`}>
             Export<span className="text-secondary tracking-wide">ID</span>
           </span>
         </a>
@@ -48,14 +50,20 @@ const Navbar = () => {
             <a
               key={link.name}
               href={link.href}
-              className="text-sm font-medium text-muted hover:text-primary dark:hover:text-white transition-colors"
+              className={`text-sm font-medium transition-colors ${
+                isScrolled 
+                  ? "text-muted hover:text-primary dark:hover:text-white" 
+                  : "text-white/80 hover:text-white"
+              }`}
             >
               {link.name}
             </a>
           ))}
           <a
             href="#booking"
-            className="bg-primary text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-secondary transition-all hover:shadow-lg active:scale-95"
+            className={`${
+              isScrolled ? "bg-primary" : "bg-accent"
+            } text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-secondary transition-all hover:shadow-lg active:scale-95`}
           >
             Mulai Kirim
           </a>
@@ -63,7 +71,9 @@ const Navbar = () => {
 
         {/* Mobile Toggle */}
         <button
-          className="md:hidden text-primary dark:text-white p-2"
+          className={`md:hidden p-2 transition-colors ${
+            isScrolled ? "text-primary dark:text-white" : "text-white"
+          }`}
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
         >
           {isMobileMenuOpen ? <X /> : <Menu />}
