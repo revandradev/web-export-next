@@ -4,6 +4,7 @@ import Services from "@/components/Services";
 import Calculator from "@/components/Calculator";
 import Tracking from "@/components/Tracking";
 import Procedure from "@/components/Procedure";
+import Testimonials from "@/components/Testimonials";
 import BookingForm from "@/components/BookingForm";
 import Footer from "@/components/Footer";
 
@@ -17,6 +18,7 @@ export default function Home() {
         <Calculator />
         <Tracking />
         <Procedure />
+        <Testimonials />
         <BookingForm />
       </main>
       <Footer />

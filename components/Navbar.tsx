@@ -20,6 +20,7 @@ const Navbar = () => {
     { name: "Kalkulator", href: "#calculator" },
     { name: "Lacak", href: "#tracking" },
     { name: "Prosedur", href: "#procedure" },
+    { name: "Testimoni", href: "#testimonials" },
     { name: "FAQ", href: "#faq" },
   ];
 
